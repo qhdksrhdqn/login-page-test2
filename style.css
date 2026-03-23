@@ -1,0 +1,13 @@
+body {background-color: black; display: flex; flex-direction: column; justify-content: center; align-items:center;}
+h1{color: white;
+  text-align: center;}
+lable{color: white; display: inline-block; width: 100px; text-align: right;}
+section{text-align: center;}
+button{width:70%; color: #faed98; background-color: #a77cf2;}
+.top-logo{display: block; width: 70px; height: auto; 
+         animation: floating 3s infinite ease-in-out;}
+@keyframes floating {
+  0% {transform: translateY(0px);}
+  50% {transform: translateY(-17px);}
+  100% {transform: translateY(0px);}
+}
